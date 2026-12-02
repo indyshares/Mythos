@@ -4,6 +4,12 @@
 
 > A cloud knowledge-management and writing workspace for novels, worldbuilding, research, and structured knowledge.
 
+---
+### ☕ Support INDY SHARES
+Enjoying this repo? [Buy me a coffee](https://indyshares.gumroad.com/coffee) to fuel future builds!  
+ชอบโปรเจกต์นี้ไหมครับ? [เลี้ยงกาแฟเป็นกำลังใจ](https://indyshares.gumroad.com/coffee) ให้ผมมีแรงทำต่อได้เลย ☕✨
+---
+
 ## Overview
 
 **Mythos** is a modern, browser-based workspace for writers and knowledge workers. It combines hierarchical files and folders, live Markdown editing, internal WikiLinks, a knowledge graph, chronological story timelines, templates, version history, import/export, PWA support, and a read-only AI knowledge assistant.
